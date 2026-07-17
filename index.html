@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fiori Cafe | Gen Z Vibe</title>
+    
+    <!-- Bold Gen Z Fonts: Syne (Headings) & Manrope (Body) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=Manrope:wght@300;400;500;700&display=swap" rel="stylesheet">
+    
+    <!-- Icons (Phosphor Icons) -->
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+    
+    <!-- Link CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav id="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo">FIORI.</a>
+            
+            <div class="nav-links">
+                <a href="#home">Home</a>
+                <a href="#experience">Story</a>
+                <a href="#reels">Vibes</a>
+                <a href="#menu">Menu</a>
+            </div>
+
+            <div class="nav-right">
+                <a href="https://instagram.com" class="social-icon"><i class="ph ph-instagram-logo"></i></a>
+                <a href="#visit" class="btn-outline">Find Us</a>
+            </div>
+
+            <button class="mobile-menu-btn" id="menuToggle">
+                <i class="ph ph-list"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Mobile Menu Overlay -->
+    <div class="mobile-menu" id="mobileMenu">
+        <button class="close-btn" id="closeMenu"><i class="ph ph-x"></i></button>
+        <div class="mobile-links">
+            <a href="#home" class="mobile-link">Home</a>
+            <a href="#experience" class="mobile-link">Story</a>
+            <a href="#reels" class="mobile-link">Vibes</a>
+            <a href="#menu" class="mobile-link">Menu</a>
+        </div>
+        <p class="mobile-footer">@FIORICAFEUK</p>
+    </div>
+
+    <!-- Hero Section -->
+    <header id="home" class="hero" style="background-image: url('image (6).jpg.jpeg'); background-size: cover; background-position: center;">
+        <div class="hero-overlay"></div>
+        <div class="hero-content reveal">
+            <span class="genz-pill">Manchester's Finest</span>
+            <h1>NOT JUST COFFEE.<br><span class="highlight-text">IT'S A VIBE.</span></h1>
+            <p>Good food, aesthetic drinks, and moments worth flexing. Welcome to the new era of cafe culture.</p>
+            <div class="hero-buttons">
+                <a href="#reels" class="btn-primary">Catch The Vibe</a>
+                <a href="#menu" class="btn-secondary">Explore Menu</a>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <span>Scroll</span>
+            <div class="line"><div class="dot"></div></div>
+        </div>
+    </header>
+
+    <!-- Experience Section -->
+    <section id="experience" class="experience">
+        <div class="container exp-grid">
+            <div class="exp-text reveal">
+                <span class="section-label">The Story</span>
+                <h2>Aesthetic by<br>design.</h2>
+                <p>We built Fiori for the modern creator. From perfectly plated brunches to matcha lattes that look as good as they taste, every corner of our space is curated for your feed and your tastebuds.</p>
+                <a href="#" class="link-arrow">Read more <i class="ph ph-arrow-right"></i></a>
+            </div>
+            <div class="exp-image reveal">
+                <img src="https://images.unsplash.com/photo-1600093463592-8e36ae95ef56?q=80&w=2940&auto=format&fit=crop" alt="Cafe Interior">
+                <div class="neon-accent-box"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Food Showcase -->
+    <section class="showcase">
+        <div class="container">
+            <div class="showcase-header reveal">
+                <span class="section-label">Our Signatures</span>
+                <h2>Made for the feed.</h2>
+            </div>
+            <div class="showcase-grid">
+                <div class="card reveal">
+                    <img src="https://images.unsplash.com/photo-1493770348161-369560ae357d?q=80&w=2940&auto=format&fit=crop" alt="Breakfast">
+                    <div class="card-overlay">
+                        <h3>Brunch Goals</h3>
+                        <p>Morning classics elevated.</p>
+                    </div>
+                </div>
+                <div class="card reveal" style="transition-delay: 0.1s;">
+                    <img src="https://images.unsplash.com/photo-1514432324607-a09d9b4aefdd?q=80&w=2787&auto=format&fit=crop" alt="Coffee">
+                    <div class="card-overlay">
+                        <h3>Caffeine Fix</h3>
+                        <p>Expertly roasted & poured.</p>
+                    </div>
+                </div>
+                <div class="card reveal" style="transition-delay: 0.2s;">
+                    <img src="https://images.unsplash.com/photo-1557308536-ee471ef2c390?q=80&w=2787&auto=format&fit=crop" alt="Cakes">
+                    <div class="card-overlay">
+                        <h3>Sweet Treats</h3>
+                        <p>Baked fresh every day.</p>
+                    </div>
+                </div>
+                <div class="card reveal" style="transition-delay: 0.3s;">
+                    <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?q=80&w=2962&auto=format&fit=crop" alt="Specials">
+                    <div class="card-overlay">
+                        <h3>Fiori Exclusives</h3>
+                        <p>Signature aesthetic plates.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- GEN Z REELS SECTION -->
+    <section id="reels" class="reels-section">
+        <!-- Hollow Text Background -->
+        <div class="reels-marquee">
+            <div class="marquee-content">
+                <span>#FIORIVIBES</span><span>✧</span>
+                <span>@FIORICAFEUK</span><span>✧</span>
+                <span>AESTHETIC CAFE</span><span>✧</span>
+                <span>#FIORIVIBES</span><span>✧</span>
+                <span>@FIORICAFEUK</span><span>✧</span>
+            </div>
+        </div>
+
+        <div class="container relative-content">
+            <div class="reels-header reveal">
+                <span class="genz-pill subtle">Live Feed</span>
+                <h2>Catch the Vibe.</h2>
+            </div>
+
+            <!-- Straight Aligned Grid -->
+            <div class="reels-container">
+                
+                <!-- Reel 1 -->
+                <div class="reel-card reveal">
+                    <video src="reel2.mp4" autoplay loop muted playsinline class="reel-video"></video>
+                    
+                    <div class="ui-overlay">
+                        <!-- Top Header -->
+                        <div class="ui-top">
+                            <div class="ui-user">
+                                <div class="ui-avatar">F</div>
+                                <span class="ui-username">@fioricafeuk</span>
+                            </div>
+                            <span class="ui-badge highlight">NEW</span>
+                        </div>
+                        
+                        <!-- Center Play -->
+                        <div class="ui-center-play">
+                            <i class="ph-fill ph-play"></i>
+                        </div>
+
+                        <!-- Bottom Info & Progress -->
+                        <div class="ui-bottom">
+                            <h4></h4>
+                            <p></p>
+                            <div class="ui-progress-bar"><div class="ui-progress-fill"></div></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Reel 2 -->
+                <div class="reel-card reveal" style="transition-delay: 0.1s;">
+                    <video src="reel1.mp4" autoplay loop muted playsinline class="reel-video"></video>
+                    
+                    <div class="ui-overlay">
+                        <!-- Top Header -->
+                        <div class="ui-top">
+                            <div class="ui-user">
+                                <div class="ui-avatar">F</div>
+                                <span class="ui-username">@fioricafeuk</span>
+                            </div>
+                            <span class="ui-badge">VIRAL</span>
+                        </div>
+                        
+                        <!-- Center Play -->
+                        <div class="ui-center-play">
+                            <i class="ph-fill ph-play"></i>
+                        </div>
+
+                        <!-- Bottom Info & Progress -->
+                        <div class="ui-bottom">
+                            <h4></h4>
+                            <p></p>
+                            <div class="ui-progress-bar"><div class="ui-progress-fill"></div></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Reel 3 -->
+                <div class="reel-card reveal" style="transition-delay: 0.2s;">
+                    <video src="reel3.mp4" autoplay loop muted playsinline class="reel-video"></video>
+                    
+                    <div class="ui-overlay">
+                        <!-- Top Header -->
+                        <div class="ui-top">
+                            <div class="ui-user">
+                                <div class="ui-avatar">F</div>
+                                <span class="ui-username">@fioricafeuk</span>
+                            </div>
+                            <span class="ui-badge">POV</span>
+                        </div>
+                        
+                        <!-- Center Play -->
+                        <div class="ui-center-play">
+                            <i class="ph-fill ph-play"></i>
+                        </div>
+
+                        <!-- Bottom Info & Progress -->
+                        <div class="ui-bottom">
+                            <h4></h4>
+                            <p></p>
+                            <div class="ui-progress-bar"><div class="ui-progress-fill"></div></div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Menu Section -->
+    <section id="menu" class="menu-section">
+        <div class="container">
+            <div class="menu-header reveal">
+                <h2>Cravings, sorted.</h2>
+                <div class="menu-tabs">
+                    <button class="tab-btn active" data-target="brunch">Brunch</button>
+                    <button class="tab-btn" data-target="coffee">Coffee</button>
+                    <button class="tab-btn" data-target="cakes">Desserts</button>
+                </div>
+            </div>
+
+            <!-- Brunch Items -->
+            <div class="menu-content active" id="brunch">
+                <div class="menu-item reveal">
+                    <div class="menu-item-top">
+                        <h3>Avocado Cloud Toast</h3>
+                        <span class="price">£XX</span>
+                    </div>
+                    <p>Sourdough, whipped feta, chili crisp, microgreens.</p>
+                </div>
+                <div class="menu-item reveal">
+                    <div class="menu-item-top">
+                        <h3>Fiori Shakshuka</h3>
+                        <span class="price">£XX</span>
+                    </div>
+                    <p>Rich tomato, perfectly baked eggs, feta, and warm house spices.</p>
+                </div>
+                <div class="menu-item reveal">
+                    <div class="menu-item-top">
+                        <h3>Truffle Mushroom Melt</h3>
+                        <span class="price">£XX</span>
+                    </div>
+                    <p>Wild mushrooms, truffle oil, melted gruyere on thick toast.</p>
+                </div>
+                <div class="menu-item reveal">
+                    <div class="menu-item-top">
+                        <h3>Pistachio French Toast</h3>
+                        <span class="price">£XX</span>
+                    </div>
+                    <p>Thick brioche, crushed pistachios, rose syrup and mascarpone.</p>
+                </div>
+            </div>
+
+            <!-- Other menus -->
+            <div class="menu-content" id="coffee">
+                <div class="menu-item reveal">
+                    <div class="menu-item-top">
+                        <h3>Signature Iced Matcha</h3>
+                        <span class="price">£XX</span>
+                    </div>
+                    <p>Ceremonial grade matcha with oat milk and strawberry cold foam.</p>
+                </div>
+                <div class="menu-item reveal">
+                    <div class="menu-item-top">
+                        <h3>Iced Brown Sugar Oat Shaken</h3>
+                        <span class="price">£XX</span>
+                    </div>
+                    <p>Double espresso, brown sugar syrup, shaken with ice.</p>
+                </div>
+            </div>
+            
+            <div class="menu-content" id="cakes">
+                <div class="menu-item reveal">
+                    <div class="menu-item-top">
+                        <h3>Burnt Basque Cheesecake</h3>
+                        <span class="price">£XX</span>
+                    </div>
+                    <p>Caramelized top, gooey center, served with berry compote.</p>
+                </div>
+            </div>
+
+            <div class="menu-btn-container reveal">
+                <a href="#" class="btn-primary">View Full Menu</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="visit" class="footer">
+        <div class="container footer-grid">
+            <div class="footer-brand">
+                <h2>FIORI.</h2>
+                <p>Not just a cafe, it's a lifestyle. Drop by and catch the vibe in Manchester.</p>
+            </div>
+            <div class="footer-links">
+                <h4>Explore</h4>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#experience">Story</a></li>
+                    <li><a href="#reels">Vibes</a></li>
+                    <li><a href="#menu">Menu</a></li>
+                </ul>
+            </div>
+            <div class="footer-social">
+                <h4>Socials</h4>
+                <ul>
+                    <li><a href="#">Instagram</a></li>
+                    <li><a href="#">TikTok</a></li>
+                    <li><a href="#">X (Twitter)</a></li>
+                </ul>
+            </div>
+            <div class="footer-location">
+                <h4>Pull Up</h4>
+                <p>1 Nobel Way,<br>Manchester,<br>M1 7FT<br>UK</p>
+                <a href="#" class="link-arrow accent-color"><i class="ph ph-map-pin"></i> Get Directions</a>
+            </div>
+        </div>
+        <div class="container footer-bottom">
+            <p>© 2026 Fiori Cafe. Aesthetic by Design.</p>
+        </div>
+    </footer>
+
+    <!-- Link JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>
